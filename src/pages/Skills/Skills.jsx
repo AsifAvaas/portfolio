@@ -1,5 +1,5 @@
-import React, { useRef, useEffect, useState } from "react";
-import { Helmet } from "react-helmet-async"; // <-- 1. IMPORT HELMET
+import React, { useRef, useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Code2, Database, Cloud, Cpu } from "lucide-react";
 import IconCloudDemo from "@/components/globe";
 import {
@@ -9,27 +9,19 @@ import {
   FaDocker,
   FaGitAlt,
   FaLinux,
-  FaFigma,
   FaAws,
-  FaBootstrap,
 } from "react-icons/fa";
 import {
   SiNextdotjs,
-  SiTypescript,
   SiTailwindcss,
-  SiPostgresql,
   SiMongodb,
-  SiGraphql,
-  SiJest,
   SiWebpack,
   SiRedux,
   SiFirebase,
   SiVercel,
   SiVite,
-  SiBootstrap,
   SiJavascript,
   SiMysql,
-  SiLaravel,
   SiExpress,
   SiFlutter,
 } from "react-icons/si";
@@ -39,7 +31,6 @@ import { FcWorkflow } from "react-icons/fc";
 
 /* ─── Tilt + glow-follow card ─────────────────────────────── */
 const MagneticCard = ({ children, accentRgb }) => {
-  // ... (Keep your existing MagneticCard code exactly as is)
   const ref = useRef(null);
   const glowRef = useRef(null);
 
@@ -93,7 +84,6 @@ const MagneticCard = ({ children, accentRgb }) => {
 
 /* ─── Skill Card ───────────────────────────────────────────── */
 const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
-  // ... (Keep your existing SkillCard code exactly as is)
   const [hovered, setHovered] = useState(false);
 
   return (
@@ -196,12 +186,15 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
                 transform: hovered ? "scale(1.1)" : "scale(1)",
               }}
             >
+              {/* Header Icon Fix */}
               <Icon
                 style={{
                   width: 22,
                   height: 22,
                   color: `rgb(${theme.accentRgb})`,
                 }}
+                aria-hidden="true"
+                role="presentation"
               />
             </div>
 
@@ -302,7 +295,6 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
 /* ─── Main Section ─────────────────────────────────────────── */
 const SkillsSection = () => {
   const skillCategories = [
-    // ... (Keep your skillCategories array exactly as is)
     {
       icon: Code2,
       title: "Frontend",
@@ -311,20 +303,65 @@ const SkillsSection = () => {
         label: "Interface",
       },
       skills: [
-        { name: "React", icon: <FaReact style={{ color: "#61DAFB" }} /> },
-        { name: "Next.js", icon: <SiNextdotjs style={{ color: "#fff" }} /> },
+        {
+          name: "React",
+          icon: (
+            <FaReact
+              style={{ color: "#61DAFB" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "Next.js",
+          icon: (
+            <SiNextdotjs
+              style={{ color: "#fff" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
         {
           name: "JavaScript",
-          icon: <SiJavascript style={{ color: "#f0db4e" }} />,
+          icon: (
+            <SiJavascript
+              style={{ color: "#f0db4e" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
         },
         {
           name: "Tailwind",
-          icon: <SiTailwindcss style={{ color: "#38B2AC" }} />,
+          icon: (
+            <SiTailwindcss
+              style={{ color: "#38B2AC" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
         },
-        { name: "Flutter", icon: <SiFlutter style={{ color: "#54C5F8" }} /> },
+        {
+          name: "Flutter",
+          icon: (
+            <SiFlutter
+              style={{ color: "#54C5F8" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
         {
           name: "HTML5/CSS3",
-          icon: <BsFileEarmarkCode style={{ color: "#E34F26" }} />,
+          icon: (
+            <BsFileEarmarkCode
+              style={{ color: "#E34F26" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
         },
       ],
     },
@@ -336,12 +373,66 @@ const SkillsSection = () => {
         label: "Server-side",
       },
       skills: [
-        { name: "Node.js", icon: <FaNodeJs style={{ color: "#339933" }} /> },
-        { name: "Python", icon: <FaPython style={{ color: "#3776AB" }} /> },
-        { name: "MongoDB", icon: <SiMongodb style={{ color: "#47A248" }} /> },
-        { name: "MySQL", icon: <SiMysql style={{ color: "#00758F" }} /> },
-        { name: "Express", icon: <SiExpress style={{ color: "#ccc" }} /> },
-        { name: "REST APIs", icon: <BsGrid1X2 style={{ color: "#FF6C37" }} /> },
+        {
+          name: "Node.js",
+          icon: (
+            <FaNodeJs
+              style={{ color: "#339933" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "Python",
+          icon: (
+            <FaPython
+              style={{ color: "#3776AB" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "MongoDB",
+          icon: (
+            <SiMongodb
+              style={{ color: "#47A248" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "MySQL",
+          icon: (
+            <SiMysql
+              style={{ color: "#00758F" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "Express",
+          icon: (
+            <SiExpress
+              style={{ color: "#ccc" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "REST APIs",
+          icon: (
+            <BsGrid1X2
+              style={{ color: "#FF6C37" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
       ],
     },
     {
@@ -352,15 +443,60 @@ const SkillsSection = () => {
         label: "Infrastructure",
       },
       skills: [
-        { name: "AWS", icon: <FaAws style={{ color: "#FF9900" }} /> },
-        { name: "Docker", icon: <FaDocker style={{ color: "#2496ED" }} /> },
+        {
+          name: "AWS",
+          icon: (
+            <FaAws
+              style={{ color: "#FF9900" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "Docker",
+          icon: (
+            <FaDocker
+              style={{ color: "#2496ED" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
         {
           name: "Kubernetes",
-          icon: <BsGrid1X2 style={{ color: "#326CE5" }} />,
+          icon: (
+            <BsGrid1X2
+              style={{ color: "#326CE5" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
         },
-        { name: "CI/CD", icon: <FcWorkflow /> },
-        { name: "Git", icon: <FaGitAlt style={{ color: "#F05032" }} /> },
-        { name: "Linux", icon: <FaLinux style={{ color: "#FCC624" }} /> },
+        {
+          name: "CI/CD",
+          icon: <FcWorkflow aria-hidden="true" role="presentation" />,
+        },
+        {
+          name: "Git",
+          icon: (
+            <FaGitAlt
+              style={{ color: "#F05032" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "Linux",
+          icon: (
+            <FaLinux
+              style={{ color: "#FCC624" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
       ],
     },
     {
@@ -373,20 +509,70 @@ const SkillsSection = () => {
       skills: [
         {
           name: "VS Code",
-          icon: <TbBrandVscode style={{ color: "#007ACC" }} />,
+          icon: (
+            <TbBrandVscode
+              style={{ color: "#007ACC" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
         },
-        { name: "Webpack", icon: <SiWebpack style={{ color: "#8DD6F9" }} /> },
-        { name: "Redux", icon: <SiRedux style={{ color: "#764ABC" }} /> },
-        { name: "Firebase", icon: <SiFirebase style={{ color: "#FFCA28" }} /> },
-        { name: "Vercel", icon: <SiVercel style={{ color: "#fff" }} /> },
-        { name: "Vite", icon: <SiVite style={{ color: "#646CFF" }} /> },
+        {
+          name: "Webpack",
+          icon: (
+            <SiWebpack
+              style={{ color: "#8DD6F9" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "Redux",
+          icon: (
+            <SiRedux
+              style={{ color: "#764ABC" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "Firebase",
+          icon: (
+            <SiFirebase
+              style={{ color: "#FFCA28" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "Vercel",
+          icon: (
+            <SiVercel
+              style={{ color: "#fff" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
+        {
+          name: "Vite",
+          icon: (
+            <SiVite
+              style={{ color: "#646CFF" }}
+              aria-hidden="true"
+              role="presentation"
+            />
+          ),
+        },
       ],
     },
   ];
 
   return (
     <>
-      {/* 2. ADD THIS HELMET BLOCK HERE */}
       <Helmet>
         <title>Tech Stack & Skills | Asif A Khuda</title>
         <meta
@@ -446,7 +632,6 @@ const SkillsSection = () => {
         @media (max-width: 700px) {
           .skills-grid { grid-template-columns: 1fr; }
         }
-
       `}</style>
 
       <main
@@ -458,7 +643,6 @@ const SkillsSection = () => {
           padding: "60px 24px",
         }}
       >
-        {/* Background mesh */}
         <div
           style={{
             position: "absolute",
@@ -472,7 +656,6 @@ const SkillsSection = () => {
           }}
         />
 
-        {/* Central Glow mapped to sit exactly behind the globe */}
         <div
           style={{
             position: "absolute",
@@ -488,7 +671,6 @@ const SkillsSection = () => {
         />
 
         <section style={{ position: "relative", zIndex: 10 }}>
-          {/* Skill Globe Container */}
           <div
             className="globe-container"
             style={{
