@@ -6,7 +6,7 @@ import "./assets/css/index.css";
 // Eagerly load above-the-fold content
 import Header from "./pages/Header/Header";
 import Hero from "./pages/Hero/Hero";
-
+import GlobalLoader from "./components/ui/GlobalLoader";
 // Lazy load everything below the fold and heavy components
 const Skills = lazy(() => import("./pages/Skills/Skills"));
 const Education = lazy(() => import("./pages/Education/Education"));
@@ -21,9 +21,7 @@ export default function App() {
   return (
     <HelmetProvider>
       <Header />
-      <Suspense
-        fallback={<div className="loading-spinner">Loading sections...</div>}
-      >
+      <Suspense fallback={<GlobalLoader />}>
         {isOnePage ? (
           <>
             <div id="home">
