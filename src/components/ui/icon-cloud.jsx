@@ -70,7 +70,7 @@ export default function IconCloud({
     if (!data) return null;
 
     return Object.values(data.simpleIcons).map((icon) =>
-      renderCustomIcon(icon, theme || "dark")
+      renderCustomIcon(icon, theme || "dark"),
     );
   }, [data, theme]);
 
@@ -83,7 +83,12 @@ export default function IconCloud({
           imageArray.length > 0 &&
           imageArray.map((image, index) => {
             return (
-              <a key={index} href="#" onClick={(e) => e.preventDefault()}>
+              <a
+                key={index}
+                href="#"
+                aria-label="Cloud Icon"
+                onClick={(e) => e.preventDefault()}
+              >
                 <img height="42" width="42" alt="A globe" src={image} />
               </a>
             );

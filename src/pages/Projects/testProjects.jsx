@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
+import { Helmet } from "react-helmet-async"; // <-- 1. IMPORT HELMET
 import GiveAHand from "../../assets/images/GiveAHand.png";
 import TalkThread from "../../assets/images/TalkThread.png";
 import HumptyDumpty from "../../assets/images/HumptyDumpty.png";
@@ -91,6 +92,7 @@ const GithubIcon = ({ color }) => (
     strokeWidth="2"
     strokeLinecap="round"
     strokeLinejoin="round"
+    aria-hidden="true"
   >
     <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
   </svg>
@@ -106,6 +108,7 @@ const GlobeIcon = ({ color }) => (
     strokeWidth="2"
     strokeLinecap="round"
     strokeLinejoin="round"
+    aria-hidden="true"
   >
     <circle cx="12" cy="12" r="10" />
     <line x1="2" y1="12" x2="22" y2="12" />
@@ -220,6 +223,7 @@ function ProjectCard({ project, i }) {
               href={project.githubLink}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Asif A Khuda Github Page"
               className="flex items-center gap-2 text-sm font-medium hover:text-white transition-colors"
               style={{ color: acc.hex }}
             >
@@ -229,6 +233,7 @@ function ProjectCard({ project, i }) {
               href={project.liveLink}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Asif A Khuda LinkedIn Page"
               className="flex items-center gap-2 text-sm font-medium hover:text-white transition-colors"
               style={{ color: acc.hex }}
             >
@@ -244,38 +249,53 @@ function ProjectCard({ project, i }) {
 /* ─── Main Section ─────────────────────────────────────────── */
 export default function Projects1() {
   return (
-    <main className="min-h-screen bg-[#04081A] relative py-24 px-6 md:px-12">
-      {/* Background Mesh */}
-      <div
-        className="fixed inset-0 pointer-events-none z-0"
-        style={{
-          backgroundImage: `
-            linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px)
-          `,
-          backgroundSize: "44px 44px",
-        }}
-      />
+    <>
+      {/* 2. ADD THIS HELMET BLOCK HERE */}
+      <Helmet>
+        <title>Portfolio Projects | Asif A Khuda</title>
+        <meta
+          name="description"
+          content="Explore the development portfolio of Asif A Khuda. Discover full-stack web applications, AI-integrated platforms, and interactive projects like CampusCrew, Give A Hand, and Talk Thread."
+        />
+        <meta
+          name="keywords"
+          content="Asif A Khuda Projects, Full-Stack Portfolio, React Developer Projects, CampusCrew, Next.js, Web Development Portfolio, MERN Stack"
+        />
+      </Helmet>
 
-      <div className="max-w-7xl mx-auto relative z-10">
-        {/* Section Header */}
-        <div className="text-center mb-20">
-          <p className="font-mono text-xs tracking-widest uppercase text-cyan-400/60 mb-3">
-            Selected Work
-          </p>
-          <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight mb-4 text-transparent bg-clip-text bg-gradient-to-r from-cyan-100 via-cyan-400 to-purple-400">
-            Projects
-          </h2>
-          <div className="w-12 h-1 bg-gradient-to-r from-cyan-400 to-purple-400 mx-auto rounded-full" />
-        </div>
+      <main className="min-h-screen bg-[#04081A] relative py-24 px-6 md:px-12">
+        {/* Background Mesh */}
+        <div
+          className="fixed inset-0 pointer-events-none z-0"
+          style={{
+            backgroundImage: `
+              linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+              linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px)
+            `,
+            backgroundSize: "44px 44px",
+          }}
+        />
 
-        {/* Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projects.map((project, i) => (
-            <ProjectCard key={i} project={project} i={i} />
-          ))}
+        <div className="max-w-7xl mx-auto relative z-10">
+          {/* Section Header */}
+          <div className="text-center mb-20">
+            <p className="font-mono text-xs tracking-widest uppercase text-cyan-400/60 mb-3">
+              Selected Work
+            </p>
+            <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight mb-4 text-transparent bg-clip-text bg-gradient-to-r from-cyan-100 via-cyan-400 to-purple-400">
+              Projects
+            </h2>
+            <div className="w-12 h-1 bg-gradient-to-r from-cyan-400 to-purple-400 mx-auto rounded-full" />
+          </div>
+
+          {/* Projects Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {projects.map((project, i) => (
+              <ProjectCard key={i} project={project} i={i} />
+            ))}
+          </div>
         </div>
-      </div>
-    </main>
+      </main>
+    </>
   );
 }

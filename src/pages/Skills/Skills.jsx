@@ -1,6 +1,7 @@
 import React, { useRef, useEffect, useState } from "react";
+import { Helmet } from "react-helmet-async"; // <-- 1. IMPORT HELMET
 import { Code2, Database, Cloud, Cpu } from "lucide-react";
-import IconCloudDemo from "@/components/globe"; // <-- Make sure this path matches your project structure
+import IconCloudDemo from "@/components/globe";
 import {
   FaReact,
   FaNodeJs,
@@ -38,6 +39,7 @@ import { FcWorkflow } from "react-icons/fc";
 
 /* ─── Tilt + glow-follow card ─────────────────────────────── */
 const MagneticCard = ({ children, accentRgb }) => {
+  // ... (Keep your existing MagneticCard code exactly as is)
   const ref = useRef(null);
   const glowRef = useRef(null);
 
@@ -91,6 +93,7 @@ const MagneticCard = ({ children, accentRgb }) => {
 
 /* ─── Skill Card ───────────────────────────────────────────── */
 const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
+  // ... (Keep your existing SkillCard code exactly as is)
   const [hovered, setHovered] = useState(false);
 
   return (
@@ -98,10 +101,10 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
       <div
         className="skill-card"
         style={{
-          height: "100%", // <-- Add this to make the gradient border stretch
+          height: "100%",
           position: "relative",
           borderRadius: "20px",
-          padding: "1px" /* gradient border trick */,
+          padding: "1px",
           background: hovered
             ? `linear-gradient(135deg, rgba(${theme.accentRgb},0.5) 0%, rgba(${theme.accentRgb},0.08) 50%, transparent 100%)`
             : "linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(255,255,255,0.02) 100%)",
@@ -111,7 +114,6 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
       >
-        {/* Inner card */}
         <div
           style={{
             background: "linear-gradient(145deg, #0c1228 0%, #070d1f 100%)",
@@ -121,11 +123,10 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
             overflow: "hidden",
             height: "100%",
             zIndex: 2,
-            display: "flex", // <-- Add this
-            flexDirection: "column", // <-- Add this
+            display: "flex",
+            flexDirection: "column",
           }}
         >
-          {/* Ghost index number */}
           <span
             style={{
               position: "absolute",
@@ -144,7 +145,6 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
             {String(index + 1).padStart(2, "0")}
           </span>
 
-          {/* Top accent bar */}
           <div
             style={{
               position: "absolute",
@@ -159,7 +159,6 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
             }}
           />
 
-          {/* Corner decoration */}
           <div
             style={{
               position: "absolute",
@@ -172,7 +171,6 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
             }}
           />
 
-          {/* Header */}
           <div
             style={{
               display: "flex",
@@ -234,7 +232,6 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
             </div>
           </div>
 
-          {/* Divider */}
           <div
             style={{
               height: "1px",
@@ -243,7 +240,6 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
             }}
           />
 
-          {/* Skills grid */}
           <div
             style={{
               display: "flex",
@@ -306,6 +302,7 @@ const SkillCard = ({ icon: Icon, title, skills, theme, index }) => {
 /* ─── Main Section ─────────────────────────────────────────── */
 const SkillsSection = () => {
   const skillCategories = [
+    // ... (Keep your skillCategories array exactly as is)
     {
       icon: Code2,
       title: "Frontend",
@@ -389,6 +386,19 @@ const SkillsSection = () => {
 
   return (
     <>
+      {/* 2. ADD THIS HELMET BLOCK HERE */}
+      <Helmet>
+        <title>Tech Stack & Skills | Asif A Khuda</title>
+        <meta
+          name="description"
+          content="Explore the technical arsenal of Asif A Khuda. Proficient in Frontend (React, Next.js), Backend (Node.js, Python), and Cloud Infrastructure (AWS, Docker)."
+        />
+        <meta
+          name="keywords"
+          content="React, Next.js, Node.js, Python, AWS, Docker, MongoDB, Kubernetes, Tailwind, Flutter, Full-Stack Developer Skills"
+        />
+      </Helmet>
+
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       <link
         rel="preconnect"
@@ -421,11 +431,11 @@ const SkillsSection = () => {
         .skills-grid {
           display: grid;
           grid-template-columns: repeat(2, 1fr);
-          gap: 32px; /* Increased gap slightly to give wider cards breathing room */
-          max-width: 1280px; /* Increased from 900px to stretch beautifully across the screen */
+          gap: 32px; 
+          max-width: 1280px; 
           margin: 0 auto;
         }
-       
+        
         @media (max-width: 1024px) {
           .skills-grid { 
             gap: 24px;
@@ -478,7 +488,7 @@ const SkillsSection = () => {
         />
 
         <section style={{ position: "relative", zIndex: 10 }}>
-          {/* Skill Globe Container added here */}
+          {/* Skill Globe Container */}
           <div
             className="globe-container"
             style={{

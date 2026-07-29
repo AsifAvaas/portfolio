@@ -1,4 +1,5 @@
 import React, { useRef, useState } from "react";
+import { Helmet } from "react-helmet-async"; // <-- 1. IMPORT HELMET
 import { ExternalLink, ArrowUpRight } from "lucide-react";
 
 /* ─── Magnetic tilt wrapper ───────────────────────────────── */
@@ -142,6 +143,7 @@ const ProjectCard = ({ project, index }) => {
                 href={project.link}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label={project.name}
                 style={{
                   display: "flex",
                   alignItems: "center",
@@ -220,6 +222,19 @@ const ExperienceSection = () => {
 
   return (
     <>
+      {/* 2. ADD THIS HELMET BLOCK HERE */}
+      <Helmet>
+        <title>Professional Experience | Asif A Khuda</title>
+        <meta
+          name="description"
+          content="Explore the professional software engineering experience of Asif A Khuda. Currently a Full-Stack Developer Intern at Arklab AI building high-performance systems like IQONA and Nestguard."
+        />
+        <meta
+          name="keywords"
+          content="Full-Stack Developer Intern, Arklab AI, IQONA, Nestguard, Software Engineering Experience, AI Integration, Web Development"
+        />
+      </Helmet>
+
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       <link
         rel="preconnect"
@@ -480,6 +495,7 @@ const ExperienceSection = () => {
                         href={experience.website}
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label="Arklab AI website"
                         style={{
                           display: "inline-flex",
                           alignItems: "center",

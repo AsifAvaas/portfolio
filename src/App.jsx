@@ -1,59 +1,63 @@
-import React, { useState } from "react";
+import React, { useState, Suspense, lazy } from "react";
+import { Route, Routes } from "react-router-dom";
+import { HelmetProvider } from "react-helmet-async";
 import "./assets/css/index.css";
-import Experience from "./pages/Experience/Experience";
-import Contact from "./pages/Contact/Contact";
-import Projects from "./pages/Projects/Projects";
+
+// Eagerly load above-the-fold content
 import Header from "./pages/Header/Header";
 import Hero from "./pages/Hero/Hero";
-import Skills from "./pages/Skills/Skills";
-import Education from "./pages/Education/Education";
 
-import { Route, Routes } from "react-router-dom";
-import ChatBot from "./components/chatbot";
+// Lazy load everything below the fold and heavy components
+const Skills = lazy(() => import("./pages/Skills/Skills"));
+const Education = lazy(() => import("./pages/Education/Education"));
+const Experience = lazy(() => import("./pages/Experience/Experience"));
+const Projects = lazy(() => import("./pages/Projects/Projects"));
+const Contact = lazy(() => import("./pages/Contact/Contact"));
+const ChatBot = lazy(() => import("./components/chatbot"));
 
 export default function App() {
-  const [isOnePage, setIsOnePage] = useState(true); // Toggle state
+  const [isOnePage, setIsOnePage] = useState(true);
 
   return (
-    <>
+    <HelmetProvider>
       <Header />
-      {/* Conditional Rendering */}
-      {isOnePage ? (
-        // One-Page Mode: Render all components together
-        <>
-          <div id="home">
-            <Hero />
-          </div>
-          <div id="Skills">
-            <Skills />
-          </div>
+      <Suspense
+        fallback={<div className="loading-spinner">Loading sections...</div>}
+      >
+        {isOnePage ? (
+          <>
+            <div id="home">
+              <Hero />
+            </div>
+            <div id="Skills">
+              <Skills />
+            </div>
+            <div id="Education">
+              <Education />
+            </div>
+            <div id="Experience">
+              <Experience />
+            </div>
+            <div id="Projects">
+              <Projects />
+            </div>
+            <div id="Contact">
+              <Contact />
+            </div>
+          </>
+        ) : (
+          <Routes>
+            <Route path="/" element={<Hero />} />
+            <Route path="/skills" element={<Skills />} />
+            <Route path="/education" element={<Education />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/projects" element={<Projects />} />
+          </Routes>
+        )}
 
-          <div id="Education">
-            <Education />
-          </div>
-          <div id="Experience">
-            <Experience />
-          </div>
-          <div id="Projects">
-            <Projects />
-          </div>
-          <div id="Contact">
-            <Contact />
-          </div>
-        </>
-      ) : (
-        // Router Mode: Use routes for navigation
-        <Routes>
-          `
-          <Route path="/" element={<Hero />} />
-          <Route path="/skills" element={<Skills />} />
-          {/* <Route path="/experience" element={<Experience />} /> */}
-          <Route path="/education" element={<Education />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/projects" element={<Projects />} />
-        </Routes>
-      )}
-      <ChatBot />
-    </>
+        {/* Chatbots are notorious performance killers. Lazy loading this alone might bump your score 10-20 points. */}
+        <ChatBot />
+      </Suspense>
+    </HelmetProvider>
   );
 }

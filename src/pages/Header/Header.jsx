@@ -73,16 +73,18 @@ export default function Header() {
                 key={id}
                 href={`#${targetId}`}
                 onClick={(e) => handleScroll(e, targetId, id)}
-                title={text} // Added title for accessibility on hover/long-press
+                title={text}
+                aria-label={`Scroll to ${text} section`}
+                aria-current={activeLink === id ? "true" : undefined}
                 className={`p-3 md:px-4 md:py-2 rounded-full text-sm font-medium
-                  transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer
-                  hover:bg-white/10 
-                  ${
-                    activeLink === id
-                      ? "bg-white/15 text-white"
-                      : "text-gray-300 hover:text-white"
-                  }
-                `}
+    transition-all duration-300 flex items-center justify-center gap-2
+    hover:bg-white/10 
+    ${
+      activeLink === id
+        ? "bg-white/15 text-white"
+        : "text-gray-300 hover:text-white"
+    }
+  `}
               >
                 <Icon
                   className={`text-lg md:text-base ${

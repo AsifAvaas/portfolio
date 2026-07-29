@@ -1,0 +1,20 @@
+# Asif A Khuda - Full-Stack Developer Portfolio
+
+> Full-Stack Engineer, Problem Solver, AI Innovator
+
+This document provides an overview of the portfolio for Asif A Khuda, a Full-Stack Developer based in Bangladesh specializing in the MERN stack, Next.js, and integrating machine learning models into scalable web applications.
+
+## Current Role
+- **Full-Stack Developer Intern** at [Arklab AI](https://www.arklabai.com)
+
+## Key Projects
+- [CampusCrew](https://campus-crew.vercel.app): Event management platform with AI-powered event suggestions and payment integrations.
+- [Give A Hand](https://giva-a-hand-project.vercel.app): Emergency response platform for verified doctors, donors, and volunteers.
+- [Talk Thread](https://talk-threads-seven.vercel.app): Blogging platform featuring infinite scrolling and SEO optimization.
+
+## Professional Links
+- [LinkedIn Profile](https://www.linkedin.com/in/asifavaas/)
+- [GitHub Repository](https://github.com/AsifAvaas)
+
+## Contact Information
+- Email: asif13.aak@gmail.com

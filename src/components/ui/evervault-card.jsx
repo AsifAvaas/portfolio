@@ -28,7 +28,7 @@ export const EvervaultCard = ({ text, className }) => {
     <div
       className={cn(
         "p-0.5  bg-transparent aspect-square  flex items-center justify-center w-full h-full relative",
-        className
+        className,
       )}
     >
       <div
@@ -93,6 +93,7 @@ export const Icon = ({ className, ...rest }) => {
       strokeWidth="1.5"
       stroke="currentColor"
       className={className}
+      aria-hidden="true"
       {...rest}
     >
       <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v12m6-6H6" />

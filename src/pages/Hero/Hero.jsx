@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import Prism from "prismjs";
+import { Helmet } from "react-helmet-async";
 import "prismjs/components/prism-javascript";
 import "@/assets/css/tomorrow.css";
 import Meteors from "@/components/ui/meteors";
@@ -17,6 +18,7 @@ const GridBackground = () => {
           width="100%"
           height="100%"
           className="absolute inset-0"
+          aria-hidden="true"
         >
           <pattern
             id="grid"
@@ -96,12 +98,19 @@ const profile = {
 
   return (
     <>
+      <Helmet>
+        <title>Asif A Khuda | Full-Stack Developer & Software Engineer</title>
+        <meta
+          name="description"
+          content="Welcome to the portfolio of Asif A Khuda. A Full-Stack Developer and competitive programmer specializing in the MERN stack, JavaScript, and crafting high-performance web solutions."
+        />
+      </Helmet>
       <main className="pt-20 lg:pt-[0rem] bg-[#020617] text-white min-h-screen">
         <section className="hero min-h-screen flex items-center relative px-4 sm:px-6 lg:px-8">
           <div className="absolute inset-0"></div>
 
           {/* Choose one of these background options */}
-          <GridBackground />
+          {/* <GridBackground /> */}
 
           {/* Or keep the original backgrounds if you prefer */}
           {/* <HexagonBackground /> */}
@@ -169,6 +178,7 @@ const profile = {
                 <a
                   href="https://github.com/AsifAvaas"
                   target="_blank"
+                  aria-label="Asif A Khuda Github Page"
                   className="group relative inline-flex items-center justify-center gap-3 bg-gradient-to-r from-blue-500 to-teal-400 p-0.5 rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-[0_0_2rem_-0.5rem_#60A5FA]"
                 >
                   <span className="block w-full px-6 sm:px-8 py-3 sm:py-4 rounded-[11px] bg-gray-900 transition-all duration-300 group-hover:bg-gradient-to-r group-hover:from-blue-500 group-hover:to-teal-400">
@@ -182,7 +192,8 @@ const profile = {
                 {/* Contact Button */}
                 <a
                   href="https://www.linkedin.com/in/asifavaas"
-                  target="blank"
+                  target="_blank"
+                  aria-label="Asif A Khuda LinkedIn Page"
                   className="group relative inline-flex items-center justify-center gap-3 p-0.5 rounded-xl bg-gradient-to-r from-gray-800 to-gray-700 transition-all duration-300 hover:scale-105 hover:shadow-[0_0_2rem_-0.5rem_#60A5FA]"
                 >
                   <span className="block w-full px-6 sm:px-8 py-3 sm:py-4 rounded-[11px] bg-gray-900 border border-gray-700/50 transition-all duration-300 group-hover:bg-gradient-to-r group-hover:from-gray-800 group-hover:to-gray-700">
