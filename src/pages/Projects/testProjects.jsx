@@ -252,7 +252,7 @@ export default function Projects1() {
     <>
       {/* 2. ADD THIS HELMET BLOCK HERE */}
       <Helmet>
-        <title>Portfolio Projects | Asif A Khuda</title>
+        <title>Portfolio | Asif A Khuda</title>
         <meta
           name="description"
           content="Explore the development portfolio of Asif A Khuda. Discover full-stack web applications, AI-integrated platforms, and interactive projects like CampusCrew, Give A Hand, and Talk Thread."
