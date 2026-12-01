@@ -1,5 +1,14 @@
 {
   "rewrites": [
+    { "source": "/quran", "destination": "/quran/index.html" },
+    { "source": "/quran/", "destination": "/quran/index.html" },
+    { "source": "/quran/privacy", "destination": "/quran/privacy/index.html" },
+    { "source": "/quran/privacy/", "destination": "/quran/privacy/index.html" },
+    { "source": "/quran/toc", "destination": "/quran/toc/index.html" },
+    { "source": "/quran/toc/", "destination": "/quran/toc/index.html" },
+    { "source": "/quran/terms", "destination": "/quran/terms/index.html" },
+    { "source": "/quran/terms/", "destination": "/quran/terms/index.html" },
+    { "source": "/quran/(.*)", "destination": "/quran/index.html" },
     { "source": "/(.*)", "destination": "/" }
   ]
 }

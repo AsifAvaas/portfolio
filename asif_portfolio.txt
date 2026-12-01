@@ -1,0 +1,253 @@
+================================================================================
+                        ASIF A KHUDA - PORTFOLIO DOSSIER
+================================================================================
+
+1. PERSONAL PROFILE & CONTACT INFORMATION
+--------------------------------------------------------------------------------
+- Full Name:          Asif A Khuda
+- Headline / Titles:  Full-Stack Developer | Software Engineer | Competitive Programmer | Problem Solver | AI Innovator
+- Role Highlights:    Full-Stack Developer & UI/UX Enthusiast
+                      JavaScript & MERN Stack Developer
+                      Django & Laravel Developer
+                      Flutter Enthusiast
+- Location:           Shahjahanpur, Dhaka, Bangladesh
+- Email:              asif13.aak@gmail.com
+- Portfolio Website:  https://www.asifakhuda.dev
+- GitHub:             https://github.com/AsifAvaas
+- LinkedIn:           https://www.linkedin.com/in/asifavaas/
+- Languages:          English (Fluent), Bengali (Native/Fluent)
+- Availability:       Graduating in 2026; open to full-time remote opportunities, on-site roles in Dhaka, and relocation for the right opportunity.
+
+
+2. EXECUTIVE SUMMARY & BIO
+--------------------------------------------------------------------------------
+Asif A Khuda is a final-year Computer Science and Engineering (CSE) student at
+Ahsanullah University of Science and Technology (CGPA: 3.89) and a Full-Stack
+Developer Intern at Arklab AI. He specializes in the MERN stack, Next.js,
+Laravel, and Python, with a strong focus on integrating Artificial Intelligence
+(NLP/ML) and Blockchain technologies into scalable, high-performance web
+applications.
+
+Built on a foundation of rigorous algorithmic thinking, he actively participates
+in competitive programming with 300+ problems solved across Codeforces and
+LeetCode, and won 1st Place at the AUST CSE Carnival Inter-University
+Programming Contest.
+
+Personal Quote:
+"From slashing execution latency in cryptocurrency trading bots to architecting
+intelligent disaster response platforms, I thrive on solving complex problems.
+I am dedicated to building secure, user-centric systems that provide automated
+insights and real value."
+
+
+3. PROFESSIONAL EXPERIENCE
+--------------------------------------------------------------------------------
+Role:     Full-Stack Developer Intern
+Company:  Arklab AI (https://www.arklabai.com)
+Duration: March 2026 – Present
+Overview: Architecting and deploying full-stack web applications, integrating
+          AI-driven intelligence, and building high-performance financial and
+          commercial platforms.
+
+Key Company Projects at Arklab AI:
+  01. IQONA
+      - Developing the MVP for an AI-powered economic intelligence system
+        tailored for the African market.
+      - Implemented comprehensive CRUD operations and secure data flows across
+        5 core modules.
+
+  02. Nestguard (https://www.nestguard.co.uk/)
+      - Built and integrated a robust customer quoting and order-taking system
+        for a UK premium wall coatings service.
+      - Streamlined the conversion funnel for end-users.
+
+  03. Super Trader
+      - Engineered backend components for a high-speed cryptocurrency arbitrage
+        bot.
+      - Focused on ultra-low latency data processing and reliable API
+        integrations.
+
+
+4. EDUCATION
+--------------------------------------------------------------------------------
+1) Bachelor of Science (B.Sc.) in Computer Science and Engineering (CSE)
+   - Institution:  Ahsanullah University of Science & Technology (AUST)
+   - Duration:     2023 – 2026
+   - Result:       CGPA: 3.89
+   - Focus Areas:  Full-Stack Development, Data Structures, Algorithms,
+                   Machine Learning
+   - Description:  Focused on comprehensive software development skills with
+                   emphasis on problem-solving, system design, and intelligent
+                   computing methodologies.
+
+2) Higher Secondary Certificate (HSC)
+   - Institution:  Cumilla Cadet College
+   - Duration:     2019 – 2021
+   - Result:       GPA: 5.00 (Science)
+   - Subjects:     Mathematics, ICT, Physics, Chemistry, Biology
+   - Description:  Developed strong analytical and critical thinking skills
+                   through comprehensive study of Science & Information
+                   technologies.
+
+3) Secondary School Certificate (SSC)
+   - Institution:  Cumilla Cadet College
+   - Year:         2019
+   - Result:       GPA: 5.00 (Science)
+   - Subjects:     Mathematics, Physics, Chemistry, Biology
+   - Description:  Focused on core science subjects with emphasis on practical
+                   laboratory work and scientific research methodologies.
+
+
+5. TECHNICAL SKILLS
+--------------------------------------------------------------------------------
+- Programming Languages:
+  JavaScript, TypeScript, C++, Python, PHP, Dart, Java, Solidity, HTML5, CSS3
+
+- Frontend Development:
+  React, Next.js, Tailwind CSS, Bootstrap, Flutter, Redux, HTML5/CSS3
+
+- Backend & APIs:
+  Node.js, Express.js, Laravel, Django, FastAPI, REST APIs, GraphQL, Prisma
+
+- Databases:
+  MongoDB, MySQL, PostgreSQL, Firebase
+
+- Cloud, DevOps & Infrastructure:
+  AWS, Docker, Kubernetes, CI/CD, Git, GitHub, GitLab, Linux, Ubuntu, Nginx,
+  Vercel
+
+- AI / Machine Learning & Web3:
+  Hugging Face Inference (Qwen 2.5, Sentence-Transformers / Xenova),
+  Retrieval-Augmented Generation (RAG), Vector Embeddings, NLP/ML Integration,
+  Hyperledger Besu (Consortium Blockchain), Solidity, Jupyter
+
+- Payment Gateways & Integrations:
+  bKash API, SSLCommerz, Cloudinary, Google OAuth 2.0, Web3Forms
+
+- Tools, Testing & Ecosystem:
+  VS Code, Vite, Webpack, Android Studio, Figma, Jest, Testing Library,
+  Cypress, SonarQube, Jira
+
+
+6. PROJECTS
+--------------------------------------------------------------------------------
+1) CampusCrew — Event Management Website
+   - Tech Stack:   React, Node.js, Python (ML), Cloudinary, bKash API
+   - Tags:         React, AI, Payments
+   - GitHub:       https://github.com/AsifAvaas/CampusCrew
+   - Live Demo:    https://campus-crew.vercel.app
+   - Description:  An intelligent event management platform featuring an
+                   AI-powered event recommendation/suggestion system,
+                   pagination, and an integrated secure payment system via
+                   bKash Gateway with QR verification for entry.
+
+2) Talk Thread — Blog Application
+   - Tech Stack:   Next.js, Node.js, MongoDB, Tailwind CSS, Google OAuth 2.0
+   - Tags:         Next.js, SEO, Infinite Scroll
+   - GitHub:       https://github.com/AsifAvaas/TalkThreads
+   - Live Demo:    https://talk-threads-seven.vercel.app
+   - Description:  A dynamic blogging platform featuring secure Google OAuth 2.0
+                   authentication, infinite scrolling for performance, and
+                   search engine optimization (SEO) to boost visibility and
+                   discovery.
+
+3) Aust CSE Carnival — Event Hosting Platform
+   - Tech Stack:   MERN Stack (MongoDB, Express.js, React, Node.js), Vercel
+   - Tags:         React, Node.js, Events
+   - GitHub:       https://github.com/AsifAvaas/AustCarnival
+   - Live Demo:    https://aust-carnival.vercel.app
+   - Description:  An interactive website for university-hosted CSE events,
+                   managing workflows for contests, hackathons, and exhibitions,
+                   complete with a secure admin panel for instructors.
+
+4) Give A Hand — Emergency & Disaster Response Platform
+   - Tech Stack:   React, Laravel, MySQL, Tailwind CSS
+   - Tags:         Full-Stack, Real-time, Healthcare
+   - GitHub:       https://github.com/AsifAvaas/Giva-A-Hand
+   - Live Demo:    https://giva-a-hand-project.vercel.app
+   - Description:  A disaster response and assistance platform where verified
+                   doctors, blood donors, and volunteers assist help seekers
+                   through bookings, real-time chat, Role-Based Access Control
+                   (RBAC), and system-wide emergency notifications.
+
+5) Humpty Dumpty — 2D Ball Game
+   - Tech Stack:   Game Development, Physics Engine
+   - Tags:         Game Dev, Physics, Leaderboard
+   - GitHub:       https://github.com/AsifAvaas/Humpty-Dumpty
+   - Demo Video:   https://www.youtube.com/watch?v=8THBytkSqf0
+   - Description:  A 2D game where players control a ball to navigate physics-
+                   based obstacles, collect stars, and complete levels,
+                   featuring a competitive ranking/leaderboard system based on
+                   level completion speed.
+
+6) Bhoj — Food Ordering Platform
+   - Tech Stack:   React, Express.js, MongoDB
+   - Tags:         React, Express, MongoDB
+   - GitHub:       https://github.com/sanjidasunny/VIVISTERIA
+   - Live Demo:    https://vivisteria.vercel.app
+   - Description:  A full-stack, user-friendly online food ordering application
+                   featuring intuitive menu browsing, order history tracking,
+                   and customer reviews.
+
+7) Turing — AI Portfolio Assistant (Built into Portfolio)
+   - Tech Stack:   React, Hugging Face Inference API, Qwen/Qwen2.5-7B-Instruct,
+                   sentence-transformers/all-MiniLM-L6-v2, RAG, Vector Store
+   - Description:  An embedded AI assistant built using Retrieval-Augmented
+                   Generation (RAG) and cosine similarity over vector embeddings
+                   to answer questions accurately about Asif's professional
+                   background in real time.
+
+8) EduBridge AI — Inclusive Learning Platform (Hackathon Project, Oct 2025)
+   - Description:  Proposed and designed an inclusive web platform tailored
+                   specifically for students with disabilities to enhance their
+                   learning experience.
+
+
+7. THESIS & ACADEMIC RESEARCH
+--------------------------------------------------------------------------------
+- Title:       "Mitigating Fraud in Microfinance using Consortium Blockchain"
+- Team:        Asif A Khuda and two teammates (Final-Year Thesis)
+- Technology:  Hyperledger Besu (Consortium Blockchain)
+- Focus:       Utilizing consortium blockchain architecture to prevent
+               "double-dipping" and "elite capture" in the microfinance sector
+               of Bangladesh.
+
+
+8. ACHIEVEMENTS & COMPETITIVE PROGRAMMING
+--------------------------------------------------------------------------------
+- Champion (1st Place):
+  Inter-University Programming Contest (AUST CSE Carnival 2.0)
+- 1st Runner Up:
+  Programming Hero Hackathon (AUST CSE Carnival 6.0)
+- Competitive Programming Problem Solving:
+  300+ total problems solved across platforms:
+  * 200+ problems solved on Codeforces
+  * 100+ problems solved on LeetCode
+
+
+9. WORK STYLE, PHILOSOPHY & CAREER GOALS
+--------------------------------------------------------------------------------
+- Career Goals:
+  Transition into a full-time Software Engineer or Full-Stack Developer role
+  focused on building scalable systems, particularly leveraging Artificial
+  Intelligence, NLP, and Full-Stack Web Development.
+
+- Tech Stack Philosophy:
+  Prefers the MERN stack and Next.js for their vibrant ecosystems and
+  component-driven architecture, enabling fast, scalable, and highly interactive
+  user interfaces.
+
+- Work Style & Soft Skills:
+  Highly adaptable developer who thrives in agile environments. Prioritizes
+  pixel-perfect UI design on the frontend and scalable, secure architecture on
+  the backend. Enjoys collaborative problem-solving and continuous learning.
+
+- Problem-Solving Approach:
+  Isolates tough bugs by checking logs, breaking problems down into smaller
+  testable parts, consulting official documentation, and collaborating with
+  senior team members for perspective when needed.
+
+- Hobbies & Interests:
+  Reading tech blogs, exploring new AI tools, competitive programming, and
+  participating in hackathons.
+
